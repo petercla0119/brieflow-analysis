@@ -2,7 +2,7 @@
 
 # Run cluster rules
 snakemake --use-conda --cores all \
-    --snakefile "../brieflow/workflow/Snakefile" \
+    --snakefile "../analysis/seq_processing/Brieflow/workflow/Snakefile" \
     --configfile "config/config.yml" \
     --rerun-triggers mtime \
     --keep-going \

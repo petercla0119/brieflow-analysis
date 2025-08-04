@@ -12,7 +12,7 @@ start_time=$(date +%s)
 # Run the cluster rules
 snakemake --executor slurm --use-conda \
     --workflow-profile "slurm/" \
-    --snakefile "../brieflow/workflow/Snakefile" \
+    --snakefile "../analysis/seq_processing/Brieflow/workflow/Snakefile" \
     --configfile "config/config.yml" \
     --latency-wait 60 \
     --rerun-triggers mtime \

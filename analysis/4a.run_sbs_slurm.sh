@@ -26,7 +26,7 @@ for PLATE in $(seq 1 $NUM_PLATES); do
     # Run Snakemake with plate filter for this plate
     snakemake --executor slurm --use-conda \
         --workflow-profile "slurm/" \
-        --snakefile "../brieflow/workflow/Snakefile" \
+        --snakefile "../analysis/seq_processing/Brieflow/workflow/Snakefile" \
         --configfile "config/config.yml" \
         --latency-wait 60 \
         --rerun-triggers mtime \
