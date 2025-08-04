@@ -1,3 +1,6 @@
 [submodule "brieflow"]
 	path = brieflow
 	url = https://github.com/cheeseman-lab/brieflow.git
+[submodule "analysis/seq_processing/Brieflow"]
+	path = analysis/seq_processing/Brieflow
+	url = https://github.com/cheeseman-lab/Brieflow.git
