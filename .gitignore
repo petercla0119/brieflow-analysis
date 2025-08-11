@@ -4,4 +4,5 @@ analysis/slurm/slurm_output/
 analysis/brieflow_output/
 .specstory/
 .DS_Store
+analysis/novaseq_250604/slurm/slurm_output/rule/*.out
 analysis/novaseq_250604/
