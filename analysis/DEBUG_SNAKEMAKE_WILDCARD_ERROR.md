@@ -107,10 +107,75 @@ The preprocessing script now runs successfully:
 
 ## Future Recommendations
 
-1. **Add validation**: Check combo file structure before workflow execution
-2. **Type annotations**: Use consistent types across wildcard handling functions
-3. **Error messages**: Provide clearer error messages for missing wildcard columns
-4. **Testing**: Add unit tests for wildcard type handling edge cases
+1. **Add validation**: Check combo file structure before workflow execution ✅ **IMPLEMENTED**
+2. **Type annotations**: Use consistent types across wildcard handling functions ✅ **IMPLEMENTED**
+3. **Error messages**: Provide clearer error messages for missing wildcard columns ✅ **IMPLEMENTED**
+4. **Testing**: Add unit tests for wildcard type handling edge cases ✅ **IMPLEMENTED**
+
+## Validation and Testing Implementation
+
+### ✅ **Validation Script: `validate_combo_files.py`**
+- **Comprehensive validation** of combo file structure before workflow execution
+- **Data type checking** for all wildcard columns (plate, well, tile, cycle, channel)
+- **Wildcard consistency validation** across SBS and phenotype files
+- **Detailed error reporting** with actionable recommendations
+- **Integration** with preprocessing script for automatic validation
+
+### ✅ **Enhanced Preprocessing Script**
+- **Automatic validation** before Snakemake execution
+- **Clear error messages** when validation fails
+- **Graceful fallback** when validation script unavailable
+- **Maintains all existing functionality** while adding safety checks
+
+### ✅ **Unit Test Suite: `test_wildcard_handling.py`**
+- **15 comprehensive test cases** covering all edge cases
+- **String vs integer wildcard handling** (Snakemake compatibility)
+- **Empty DataFrame handling** (graceful error handling)
+- **Mixed data type scenarios** (robust type conversion)
+- **Performance testing** for large datasets
+- **Validation testing** for combo file structure
+
+### ✅ **Improved Error Handling**
+- **Graceful handling** of empty filtering results
+- **Clear error messages** for missing wildcard columns
+- **Type conversion safety** for string/integer wildcards
+- **Comprehensive logging** for debugging workflow issues
+
+## Usage Examples
+
+### Validation Before Execution
+```bash
+# Manual validation
+python3 validate_combo_files.py
+
+# Automatic validation (integrated in preprocessing)
+./1.run_preprocessing_fixed.sh -n
+```
+
+### Running Tests
+```bash
+# Run all tests
+python3 test_wildcard_handling.py
+
+# Run specific test class
+python3 -m unittest test_wildcard_handling.TestWildcardTypeHandling
+```
+
+### Validation Report Example
+```
+============================================================
+COBO FILES VALIDATION REPORT
+============================================================
+Overall Status: PASS
+
+File Validation Results:
+------------------------------
+sbs_combo.tsv: ✅ PASS
+phenotype_combo.tsv: ✅ PASS
+
+✅ All validation checks passed! You can now run the Snakemake workflow.
+============================================================
+```
 
 ---
 
