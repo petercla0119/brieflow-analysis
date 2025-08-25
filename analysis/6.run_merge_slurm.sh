@@ -1,5 +1,9 @@
 #!/bin/bash
 
+# activate conda env so snakemake is available
+source /gpfs/gsfs12/users/koppikarps/conda/etc/profile.d/conda.sh
+conda activate brieflow_main_env
+
 # Log all output to a log file (stdout and stderr)
 mkdir -p slurm/slurm_output/main
 start_time_formatted=$(date +%Y%m%d_%H%M%S)
@@ -15,8 +19,12 @@ snakemake --executor slurm --use-conda \
     --snakefile "../brieflow/workflow/Snakefile" \
     --configfile "config/config.yml" \
     --latency-wait 60 \
+    --rerun-incomplete \
     --rerun-triggers mtime \
     --keep-going \
+    --max-jobs-per-timespan "60/1m" \
+    --max-status-checks-per-second 0.05 \
+    --jobs 100 \
     --until all_merge
 
 # End timing and calculate duration

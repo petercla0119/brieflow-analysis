@@ -1,5 +1,9 @@
 #!/bin/bash
 
+# activate conda env so snakemake is available
+source /gpfs/gsfs12/users/koppikarps/conda/etc/profile.d/conda.sh
+conda activate brieflow_main_env
+
 # Log all output to a log file (stdout and stderr)
 mkdir -p slurm/slurm_output/main
 start_time_formatted=$(date +%Y%m%d_%H%M%S)
@@ -10,7 +14,7 @@ exec > >(tee -a "$log_file") 2>&1
 start_time=$(date +%s)
 
 # TODO: Set number of plates to process
-NUM_PLATES=None
+NUM_PLATES=1
 
 echo "===== STARTING SEQUENTIAL PROCESSING OF $NUM_PLATES PLATES ====="
 
@@ -28,9 +32,13 @@ for PLATE in $(seq 1 $NUM_PLATES); do
         --workflow-profile "slurm/" \
         --snakefile "../brieflow/workflow/Snakefile" \
         --configfile "config/config.yml" \
-        --latency-wait 60 \
+        --latency-wait 120 \
         --rerun-triggers mtime \
         --keep-going \
+        --rerun-incomplete \
+        --max-jobs-per-timespan "60/1m" \
+        --max-status-checks-per-second 0.05 \
+        --jobs 100 \
         --groups apply_ic_field_phenotype=extract_phenotype_info_group \
                 align_phenotype=extract_phenotype_info_group \
                 segment_phenotype=extract_phenotype_info_group \

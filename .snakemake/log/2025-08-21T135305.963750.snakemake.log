@@ -1,0 +1,469 @@
+host: enterprise.local
+Building DAG of jobs...
+Using shell: /opt/homebrew/bin/bash
+Provided cores: 24
+Rules claiming more threads will be scaled down.
+Job stats:
+job                           count
+--------------------------  -------
+all_preprocess                    1
+calculate_ic_phenotype            1
+calculate_ic_sbs                  5
+combine_metadata_phenotype        1
+combine_metadata_sbs              1
+convert_phenotype                51
+convert_sbs                      30
+extract_metadata_phenotype       51
+extract_metadata_sbs             30
+total                           171
+
+Select jobs to execute...
+Execute 24 jobs...
+
+[Thu Aug 21 13:53:08 2025]
+localrule convert_phenotype:
+    input: /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining1_20250221_140528_194/Well6_Point6_0007_ChannelDAPI_2_Seq0007.nd2, /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining1_20250221_140528_194/Well6_Point6_0007_ChannelCy3_Seq28737.nd2, /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining1_20250221_140528_194/Well6_Point6_0007_ChannelFar-red_Seq43102.nd2, /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining1_20250221_140528_194/Well6_Point6_0007_ChannelGFP_1_Seq14372.nd2, /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining2_20250226_140858_260/Well6_Point6_0007_ChannelDAPI_2_Seq0007.nd2, /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining2_20250226_140858_260/Well6_Point6_0007_ChannelCy3_Seq28737.nd2, /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining2_20250226_140858_260/Well6_Point6_0007_ChannelFar-red_Seq43102.nd2, /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining2_20250226_140858_260/Well6_Point6_0007_ChannelGFP_1_Seq14372.nd2
+    output: analysis/brieflow_output/preprocess/images/phenotype/P-1_W-Well6_T-7__image.tiff
+    jobid: 126
+    reason: Missing output files: analysis/brieflow_output/preprocess/images/phenotype/P-1_W-Well6_T-7__image.tiff
+    wildcards: plate=1, well=Well6, tile=7
+    resources: tmpdir=/var/folders/4g/41cjjsn57vb448hbcj_0skkc0000h_/T
+
+[Thu Aug 21 13:53:09 2025]
+localrule convert_sbs:
+    output: analysis/brieflow_output/preprocess/images/sbs/P-1_W-6_T-3_C-3__image.tiff
+    jobid: 49
+    reason: Missing output files: analysis/brieflow_output/preprocess/images/sbs/P-1_W-6_T-3_C-3__image.tiff
+    wildcards: plate=1, well=6, tile=3, cycle=3
+    resources: tmpdir=/var/folders/4g/41cjjsn57vb448hbcj_0skkc0000h_/T
+
+[Thu Aug 21 13:53:09 2025]
+localrule convert_phenotype:
+    input: /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining1_20250221_140528_194/Well6_Point6_0037_ChannelDAPI_2_Seq0037.nd2, /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining1_20250221_140528_194/Well6_Point6_0037_ChannelCy3_Seq28767.nd2, /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining1_20250221_140528_194/Well6_Point6_0037_ChannelFar-red_Seq43132.nd2, /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining1_20250221_140528_194/Well6_Point6_0037_ChannelGFP_1_Seq14402.nd2, /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining2_20250226_140858_260/Well6_Point6_0037_ChannelDAPI_2_Seq0037.nd2, /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining2_20250226_140858_260/Well6_Point6_0037_ChannelCy3_Seq28767.nd2, /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining2_20250226_140858_260/Well6_Point6_0037_ChannelFar-red_Seq43132.nd2, /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining2_20250226_140858_260/Well6_Point6_0037_ChannelGFP_1_Seq14402.nd2
+    output: analysis/brieflow_output/preprocess/images/phenotype/P-1_W-Well6_T-37__image.tiff
+    jobid: 156
+    reason: Missing output files: analysis/brieflow_output/preprocess/images/phenotype/P-1_W-Well6_T-37__image.tiff
+    wildcards: plate=1, well=Well6, tile=37
+    resources: tmpdir=/var/folders/4g/41cjjsn57vb448hbcj_0skkc0000h_/T
+
+[Thu Aug 21 13:53:09 2025]
+localrule extract_metadata_phenotype:
+    input: /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining2_20250226_140858_260/Well6_Point6_0048_ChannelDAPI_2_Seq0048.nd2, /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining2_20250226_140858_260/Well6_Point6_0048_ChannelCy3_Seq28778.nd2, /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining2_20250226_140858_260/Well6_Point6_0048_ChannelFar-red_Seq43143.nd2, /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining2_20250226_140858_260/Well6_Point6_0048_ChannelGFP_1_Seq14413.nd2
+    output: analysis/brieflow_output/preprocess/metadata/phenotype/P-1_W-Well6_T-48__metadata.tsv
+    jobid: 116
+    reason: Missing output files: analysis/brieflow_output/preprocess/metadata/phenotype/P-1_W-Well6_T-48__metadata.tsv
+    wildcards: plate=1, well=Well6, tile=48
+    resources: tmpdir=/var/folders/4g/41cjjsn57vb448hbcj_0skkc0000h_/T
+
+[Thu Aug 21 13:53:09 2025]
+localrule extract_metadata_sbs:
+    output: analysis/brieflow_output/preprocess/metadata/sbs/P-1_W-6_T-0_C-1__metadata.tsv
+    jobid: 2
+    reason: Missing output files: analysis/brieflow_output/preprocess/metadata/sbs/P-1_W-6_T-0_C-1__metadata.tsv
+    wildcards: plate=1, well=6, tile=0, cycle=1
+    resources: tmpdir=/var/folders/4g/41cjjsn57vb448hbcj_0skkc0000h_/T
+
+[Thu Aug 21 13:53:09 2025]
+localrule extract_metadata_phenotype:
+    input: /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining2_20250226_140858_260/Well6_Point6_0021_ChannelDAPI_2_Seq0021.nd2, /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining2_20250226_140858_260/Well6_Point6_0021_ChannelCy3_Seq28751.nd2, /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining2_20250226_140858_260/Well6_Point6_0021_ChannelFar-red_Seq43116.nd2, /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining2_20250226_140858_260/Well6_Point6_0021_ChannelGFP_1_Seq14386.nd2
+    output: analysis/brieflow_output/preprocess/metadata/phenotype/P-1_W-Well6_T-21__metadata.tsv
+    jobid: 89
+    reason: Missing output files: analysis/brieflow_output/preprocess/metadata/phenotype/P-1_W-Well6_T-21__metadata.tsv
+    wildcards: plate=1, well=Well6, tile=21
+    resources: tmpdir=/var/folders/4g/41cjjsn57vb448hbcj_0skkc0000h_/T
+
+[Thu Aug 21 13:53:09 2025]
+localrule extract_metadata_phenotype:
+    input: /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining2_20250226_140858_260/Well6_Point6_0049_ChannelDAPI_2_Seq0049.nd2, /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining2_20250226_140858_260/Well6_Point6_0049_ChannelCy3_Seq28779.nd2, /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining2_20250226_140858_260/Well6_Point6_0049_ChannelFar-red_Seq43144.nd2, /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining2_20250226_140858_260/Well6_Point6_0049_ChannelGFP_1_Seq14414.nd2
+    output: analysis/brieflow_output/preprocess/metadata/phenotype/P-1_W-Well6_T-49__metadata.tsv
+    jobid: 117
+    reason: Missing output files: analysis/brieflow_output/preprocess/metadata/phenotype/P-1_W-Well6_T-49__metadata.tsv
+    wildcards: plate=1, well=Well6, tile=49
+    resources: tmpdir=/var/folders/4g/41cjjsn57vb448hbcj_0skkc0000h_/T
+
+[Thu Aug 21 13:53:09 2025]
+localrule extract_metadata_sbs:
+    output: analysis/brieflow_output/preprocess/metadata/sbs/P-1_W-6_T-5_C-4__metadata.tsv
+    jobid: 30
+    reason: Missing output files: analysis/brieflow_output/preprocess/metadata/sbs/P-1_W-6_T-5_C-4__metadata.tsv
+    wildcards: plate=1, well=6, tile=5, cycle=4
+    resources: tmpdir=/var/folders/4g/41cjjsn57vb448hbcj_0skkc0000h_/T
+
+[Thu Aug 21 13:53:09 2025]
+localrule convert_sbs:
+    output: analysis/brieflow_output/preprocess/images/sbs/P-1_W-6_T-1_C-5__image.tiff
+    jobid: 41
+    reason: Missing output files: analysis/brieflow_output/preprocess/images/sbs/P-1_W-6_T-1_C-5__image.tiff
+    wildcards: plate=1, well=6, tile=1, cycle=5
+    resources: tmpdir=/var/folders/4g/41cjjsn57vb448hbcj_0skkc0000h_/T
+
+[Thu Aug 21 13:53:09 2025]
+localrule convert_phenotype:
+    input: /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining1_20250221_140528_194/Well6_Point6_0024_ChannelDAPI_2_Seq0024.nd2, /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining1_20250221_140528_194/Well6_Point6_0024_ChannelCy3_Seq28754.nd2, /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining1_20250221_140528_194/Well6_Point6_0024_ChannelFar-red_Seq43119.nd2, /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining1_20250221_140528_194/Well6_Point6_0024_ChannelGFP_1_Seq14389.nd2, /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining2_20250226_140858_260/Well6_Point6_0024_ChannelDAPI_2_Seq0024.nd2, /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining2_20250226_140858_260/Well6_Point6_0024_ChannelCy3_Seq28754.nd2, /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining2_20250226_140858_260/Well6_Point6_0024_ChannelFar-red_Seq43119.nd2, /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining2_20250226_140858_260/Well6_Point6_0024_ChannelGFP_1_Seq14389.nd2
+    output: analysis/brieflow_output/preprocess/images/phenotype/P-1_W-Well6_T-24__image.tiff
+    jobid: 143
+    reason: Missing output files: analysis/brieflow_output/preprocess/images/phenotype/P-1_W-Well6_T-24__image.tiff
+    wildcards: plate=1, well=Well6, tile=24
+    resources: tmpdir=/var/folders/4g/41cjjsn57vb448hbcj_0skkc0000h_/T
+
+[Thu Aug 21 13:53:09 2025]
+localrule extract_metadata_sbs:
+    output: analysis/brieflow_output/preprocess/metadata/sbs/P-1_W-6_T-0_C-2__metadata.tsv
+    jobid: 3
+    reason: Missing output files: analysis/brieflow_output/preprocess/metadata/sbs/P-1_W-6_T-0_C-2__metadata.tsv
+    wildcards: plate=1, well=6, tile=0, cycle=2
+    resources: tmpdir=/var/folders/4g/41cjjsn57vb448hbcj_0skkc0000h_/T
+
+[Thu Aug 21 13:53:09 2025]
+localrule extract_metadata_phenotype:
+    input: /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining2_20250226_140858_260/Well6_Point6_0022_ChannelDAPI_2_Seq0022.nd2, /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining2_20250226_140858_260/Well6_Point6_0022_ChannelCy3_Seq28752.nd2, /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining2_20250226_140858_260/Well6_Point6_0022_ChannelFar-red_Seq43117.nd2, /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining2_20250226_140858_260/Well6_Point6_0022_ChannelGFP_1_Seq14387.nd2
+    output: analysis/brieflow_output/preprocess/metadata/phenotype/P-1_W-Well6_T-22__metadata.tsv
+    jobid: 90
+    reason: Missing output files: analysis/brieflow_output/preprocess/metadata/phenotype/P-1_W-Well6_T-22__metadata.tsv
+    wildcards: plate=1, well=Well6, tile=22
+    resources: tmpdir=/var/folders/4g/41cjjsn57vb448hbcj_0skkc0000h_/T
+
+[Thu Aug 21 13:53:09 2025]
+localrule convert_sbs:
+    output: analysis/brieflow_output/preprocess/images/sbs/P-1_W-6_T-0_C-5__image.tiff
+    jobid: 36
+    reason: Missing output files: analysis/brieflow_output/preprocess/images/sbs/P-1_W-6_T-0_C-5__image.tiff
+    wildcards: plate=1, well=6, tile=0, cycle=5
+    resources: tmpdir=/var/folders/4g/41cjjsn57vb448hbcj_0skkc0000h_/T
+
+[Thu Aug 21 13:53:09 2025]
+localrule convert_phenotype:
+    input: /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining1_20250221_140528_194/Well6_Point6_0025_ChannelDAPI_2_Seq0025.nd2, /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining1_20250221_140528_194/Well6_Point6_0025_ChannelCy3_Seq28755.nd2, /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining1_20250221_140528_194/Well6_Point6_0025_ChannelFar-red_Seq43120.nd2, /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining1_20250221_140528_194/Well6_Point6_0025_ChannelGFP_1_Seq14390.nd2, /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining2_20250226_140858_260/Well6_Point6_0025_ChannelDAPI_2_Seq0025.nd2, /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining2_20250226_140858_260/Well6_Point6_0025_ChannelCy3_Seq28755.nd2, /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining2_20250226_140858_260/Well6_Point6_0025_ChannelFar-red_Seq43120.nd2, /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining2_20250226_140858_260/Well6_Point6_0025_ChannelGFP_1_Seq14390.nd2
+    output: analysis/brieflow_output/preprocess/images/phenotype/P-1_W-Well6_T-25__image.tiff
+    jobid: 144
+    reason: Missing output files: analysis/brieflow_output/preprocess/images/phenotype/P-1_W-Well6_T-25__image.tiff
+    wildcards: plate=1, well=Well6, tile=25
+    resources: tmpdir=/var/folders/4g/41cjjsn57vb448hbcj_0skkc0000h_/T
+
+[Thu Aug 21 13:53:09 2025]
+localrule extract_metadata_sbs:
+    output: analysis/brieflow_output/preprocess/metadata/sbs/P-1_W-6_T-5_C-5__metadata.tsv
+    jobid: 31
+    reason: Missing output files: analysis/brieflow_output/preprocess/metadata/sbs/P-1_W-6_T-5_C-5__metadata.tsv
+    wildcards: plate=1, well=6, tile=5, cycle=5
+    resources: tmpdir=/var/folders/4g/41cjjsn57vb448hbcj_0skkc0000h_/T
+
+[Thu Aug 21 13:53:09 2025]
+localrule extract_metadata_phenotype:
+    input: /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining2_20250226_140858_260/Well6_Point6_0050_ChannelDAPI_2_Seq0050.nd2, /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining2_20250226_140858_260/Well6_Point6_0050_ChannelCy3_Seq28780.nd2, /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining2_20250226_140858_260/Well6_Point6_0050_ChannelFar-red_Seq43145.nd2, /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining2_20250226_140858_260/Well6_Point6_0050_ChannelGFP_1_Seq14415.nd2
+    output: analysis/brieflow_output/preprocess/metadata/phenotype/P-1_W-Well6_T-50__metadata.tsv
+    jobid: 118
+    reason: Missing output files: analysis/brieflow_output/preprocess/metadata/phenotype/P-1_W-Well6_T-50__metadata.tsv
+    wildcards: plate=1, well=Well6, tile=50
+    resources: tmpdir=/var/folders/4g/41cjjsn57vb448hbcj_0skkc0000h_/T
+
+[Thu Aug 21 13:53:09 2025]
+localrule extract_metadata_sbs:
+    output: analysis/brieflow_output/preprocess/metadata/sbs/P-1_W-6_T-3_C-1__metadata.tsv
+    jobid: 17
+    reason: Missing output files: analysis/brieflow_output/preprocess/metadata/sbs/P-1_W-6_T-3_C-1__metadata.tsv
+    wildcards: plate=1, well=6, tile=3, cycle=1
+    resources: tmpdir=/var/folders/4g/41cjjsn57vb448hbcj_0skkc0000h_/T
+
+[Thu Aug 21 13:53:09 2025]
+localrule extract_metadata_sbs:
+    output: analysis/brieflow_output/preprocess/metadata/sbs/P-1_W-6_T-0_C-3__metadata.tsv
+    jobid: 4
+    reason: Missing output files: analysis/brieflow_output/preprocess/metadata/sbs/P-1_W-6_T-0_C-3__metadata.tsv
+    wildcards: plate=1, well=6, tile=0, cycle=3
+    resources: tmpdir=/var/folders/4g/41cjjsn57vb448hbcj_0skkc0000h_/T
+
+[Thu Aug 21 13:53:09 2025]
+localrule extract_metadata_phenotype:
+    input: /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining2_20250226_140858_260/Well6_Point6_0023_ChannelDAPI_2_Seq0023.nd2, /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining2_20250226_140858_260/Well6_Point6_0023_ChannelCy3_Seq28753.nd2, /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining2_20250226_140858_260/Well6_Point6_0023_ChannelFar-red_Seq43118.nd2, /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining2_20250226_140858_260/Well6_Point6_0023_ChannelGFP_1_Seq14388.nd2
+    output: analysis/brieflow_output/preprocess/metadata/phenotype/P-1_W-Well6_T-23__metadata.tsv
+    jobid: 91
+    reason: Missing output files: analysis/brieflow_output/preprocess/metadata/phenotype/P-1_W-Well6_T-23__metadata.tsv
+    wildcards: plate=1, well=Well6, tile=23
+    resources: tmpdir=/var/folders/4g/41cjjsn57vb448hbcj_0skkc0000h_/T
+
+[Thu Aug 21 13:53:09 2025]
+localrule convert_sbs:
+    output: analysis/brieflow_output/preprocess/images/sbs/P-1_W-6_T-2_C-1__image.tiff
+    jobid: 42
+    reason: Missing output files: analysis/brieflow_output/preprocess/images/sbs/P-1_W-6_T-2_C-1__image.tiff
+    wildcards: plate=1, well=6, tile=2, cycle=1
+    resources: tmpdir=/var/folders/4g/41cjjsn57vb448hbcj_0skkc0000h_/T
+
+[Thu Aug 21 13:53:09 2025]
+localrule convert_phenotype:
+    input: /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining1_20250221_140528_194/Well6_Point6_0026_ChannelDAPI_2_Seq0026.nd2, /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining1_20250221_140528_194/Well6_Point6_0026_ChannelCy3_Seq28756.nd2, /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining1_20250221_140528_194/Well6_Point6_0026_ChannelFar-red_Seq43121.nd2, /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining1_20250221_140528_194/Well6_Point6_0026_ChannelGFP_1_Seq14391.nd2, /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining2_20250226_140858_260/Well6_Point6_0026_ChannelDAPI_2_Seq0026.nd2, /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining2_20250226_140858_260/Well6_Point6_0026_ChannelCy3_Seq28756.nd2, /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining2_20250226_140858_260/Well6_Point6_0026_ChannelFar-red_Seq43121.nd2, /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining2_20250226_140858_260/Well6_Point6_0026_ChannelGFP_1_Seq14391.nd2
+    output: analysis/brieflow_output/preprocess/images/phenotype/P-1_W-Well6_T-26__image.tiff
+    jobid: 145
+    reason: Missing output files: analysis/brieflow_output/preprocess/images/phenotype/P-1_W-Well6_T-26__image.tiff
+    wildcards: plate=1, well=Well6, tile=26
+    resources: tmpdir=/var/folders/4g/41cjjsn57vb448hbcj_0skkc0000h_/T
+
+[Thu Aug 21 13:53:09 2025]
+localrule extract_metadata_sbs:
+    output: analysis/brieflow_output/preprocess/metadata/sbs/P-1_W-6_T-0_C-4__metadata.tsv
+    jobid: 5
+    reason: Missing output files: analysis/brieflow_output/preprocess/metadata/sbs/P-1_W-6_T-0_C-4__metadata.tsv
+    wildcards: plate=1, well=6, tile=0, cycle=4
+    resources: tmpdir=/var/folders/4g/41cjjsn57vb448hbcj_0skkc0000h_/T
+
+[Thu Aug 21 13:53:09 2025]
+localrule extract_metadata_phenotype:
+    input: /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining2_20250226_140858_260/Well6_Point6_0024_ChannelDAPI_2_Seq0024.nd2, /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining2_20250226_140858_260/Well6_Point6_0024_ChannelCy3_Seq28754.nd2, /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining2_20250226_140858_260/Well6_Point6_0024_ChannelFar-red_Seq43119.nd2, /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining2_20250226_140858_260/Well6_Point6_0024_ChannelGFP_1_Seq14389.nd2
+    output: analysis/brieflow_output/preprocess/metadata/phenotype/P-1_W-Well6_T-24__metadata.tsv
+    jobid: 92
+    reason: Missing output files: analysis/brieflow_output/preprocess/metadata/phenotype/P-1_W-Well6_T-24__metadata.tsv
+    wildcards: plate=1, well=Well6, tile=24
+    resources: tmpdir=/var/folders/4g/41cjjsn57vb448hbcj_0skkc0000h_/T
+
+[Thu Aug 21 13:53:09 2025]
+localrule convert_sbs:
+    output: analysis/brieflow_output/preprocess/images/sbs/P-1_W-6_T-1_C-1__image.tiff
+    jobid: 37
+    reason: Missing output files: analysis/brieflow_output/preprocess/images/sbs/P-1_W-6_T-1_C-1__image.tiff
+    wildcards: plate=1, well=6, tile=1, cycle=1
+    resources: tmpdir=/var/folders/4g/41cjjsn57vb448hbcj_0skkc0000h_/T
+
+[Thu Aug 21 13:53:17 2025]
+Finished job 116.
+1 of 171 steps (1%) done
+[Thu Aug 21 13:53:17 2025]
+Finished job 92.
+2 of 171 steps (1%) done
+Select jobs to execute...
+Execute 2 jobs...
+
+[Thu Aug 21 13:53:17 2025]
+localrule extract_metadata_phenotype:
+    input: /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining2_20250226_140858_260/Well6_Point6_0011_ChannelDAPI_2_Seq0011.nd2, /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining2_20250226_140858_260/Well6_Point6_0011_ChannelCy3_Seq28741.nd2, /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining2_20250226_140858_260/Well6_Point6_0011_ChannelFar-red_Seq43106.nd2, /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining2_20250226_140858_260/Well6_Point6_0011_ChannelGFP_1_Seq14376.nd2
+    output: analysis/brieflow_output/preprocess/metadata/phenotype/P-1_W-Well6_T-11__metadata.tsv
+    jobid: 79
+    reason: Missing output files: analysis/brieflow_output/preprocess/metadata/phenotype/P-1_W-Well6_T-11__metadata.tsv
+    wildcards: plate=1, well=Well6, tile=11
+    resources: tmpdir=/var/folders/4g/41cjjsn57vb448hbcj_0skkc0000h_/T
+
+[Thu Aug 21 13:53:17 2025]
+localrule extract_metadata_sbs:
+    output: analysis/brieflow_output/preprocess/metadata/sbs/P-1_W-6_T-2_C-2__metadata.tsv
+    jobid: 13
+    reason: Missing output files: analysis/brieflow_output/preprocess/metadata/sbs/P-1_W-6_T-2_C-2__metadata.tsv
+    wildcards: plate=1, well=6, tile=2, cycle=2
+    resources: tmpdir=/var/folders/4g/41cjjsn57vb448hbcj_0skkc0000h_/T
+
+[Thu Aug 21 13:53:17 2025]
+Finished job 117.
+3 of 171 steps (2%) done
+[Thu Aug 21 13:53:17 2025]
+Finished job 91.
+4 of 171 steps (2%) done
+[Thu Aug 21 13:53:17 2025]
+Finished job 89.
+5 of 171 steps (3%) done
+[Thu Aug 21 13:53:17 2025]
+Finished job 118.
+6 of 171 steps (4%) done
+RuleException:
+CalledProcessError in file /Users/cspeters/projects/ops/brieflow-analysis/brieflow/workflow/rules/preprocess.smk, line 94:
+Command 'set -euo pipefail;  /Users/cspeters/anaconda3/envs/brieflow_main_env/bin/python3.11 /Users/cspeters/projects/ops/brieflow-analysis/.snakemake/scripts/tmprxnk_ikg.nd2_to_tiff.py' returned non-zero exit status 1.
+[Thu Aug 21 13:53:17 2025]
+Error in rule convert_sbs:
+    jobid: 49
+    output: analysis/brieflow_output/preprocess/images/sbs/P-1_W-6_T-3_C-3__image.tiff
+
+RuleException:
+CalledProcessError in file /Users/cspeters/projects/ops/brieflow-analysis/brieflow/workflow/rules/preprocess.smk, line 94:
+Command 'set -euo pipefail;  /Users/cspeters/anaconda3/envs/brieflow_main_env/bin/python3.11 /Users/cspeters/projects/ops/brieflow-analysis/.snakemake/scripts/tmprv9tago7.nd2_to_tiff.py' returned non-zero exit status 1.
+RuleException:
+CalledProcessError in file /Users/cspeters/projects/ops/brieflow-analysis/brieflow/workflow/rules/preprocess.smk, line 25:
+Command 'set -euo pipefail;  /Users/cspeters/anaconda3/envs/brieflow_main_env/bin/python3.11 /Users/cspeters/projects/ops/brieflow-analysis/.snakemake/scripts/tmp1xpjpxcv.extract_tile_metadata.py' returned non-zero exit status 1.
+[Thu Aug 21 13:53:17 2025]
+RuleException:
+CalledProcessError in file /Users/cspeters/projects/ops/brieflow-analysis/brieflow/workflow/rules/preprocess.smk, line 25:
+Command 'set -euo pipefail;  /Users/cspeters/anaconda3/envs/brieflow_main_env/bin/python3.11 /Users/cspeters/projects/ops/brieflow-analysis/.snakemake/scripts/tmpbfa6304p.extract_tile_metadata.py' returned non-zero exit status 1.
+RuleException:
+CalledProcessError in file /Users/cspeters/projects/ops/brieflow-analysis/brieflow/workflow/rules/preprocess.smk, line 25:
+Command 'set -euo pipefail;  /Users/cspeters/anaconda3/envs/brieflow_main_env/bin/python3.11 /Users/cspeters/projects/ops/brieflow-analysis/.snakemake/scripts/tmprsxzg38h.extract_tile_metadata.py' returned non-zero exit status 1.
+RuleException:
+CalledProcessError in file /Users/cspeters/projects/ops/brieflow-analysis/brieflow/workflow/rules/preprocess.smk, line 25:
+Command 'set -euo pipefail;  /Users/cspeters/anaconda3/envs/brieflow_main_env/bin/python3.11 /Users/cspeters/projects/ops/brieflow-analysis/.snakemake/scripts/tmpxv_mfztj.extract_tile_metadata.py' returned non-zero exit status 1.
+RuleException:
+CalledProcessError in file /Users/cspeters/projects/ops/brieflow-analysis/brieflow/workflow/rules/preprocess.smk, line 94:
+Command 'set -euo pipefail;  /Users/cspeters/anaconda3/envs/brieflow_main_env/bin/python3.11 /Users/cspeters/projects/ops/brieflow-analysis/.snakemake/scripts/tmp55u1oo_j.nd2_to_tiff.py' returned non-zero exit status 1.
+RuleException:
+CalledProcessError in file /Users/cspeters/projects/ops/brieflow-analysis/brieflow/workflow/rules/preprocess.smk, line 25:
+Command 'set -euo pipefail;  /Users/cspeters/anaconda3/envs/brieflow_main_env/bin/python3.11 /Users/cspeters/projects/ops/brieflow-analysis/.snakemake/scripts/tmptaxi8ydj.extract_tile_metadata.py' returned non-zero exit status 1.
+[Thu Aug 21 13:53:17 2025]
+RuleException:
+CalledProcessError in file /Users/cspeters/projects/ops/brieflow-analysis/brieflow/workflow/rules/preprocess.smk, line 94:
+Command 'set -euo pipefail;  /Users/cspeters/anaconda3/envs/brieflow_main_env/bin/python3.11 /Users/cspeters/projects/ops/brieflow-analysis/.snakemake/scripts/tmplozuqz4z.nd2_to_tiff.py' returned non-zero exit status 1.
+RuleException:
+CalledProcessError in file /Users/cspeters/projects/ops/brieflow-analysis/brieflow/workflow/rules/preprocess.smk, line 94:
+Command 'set -euo pipefail;  /Users/cspeters/anaconda3/envs/brieflow_main_env/bin/python3.11 /Users/cspeters/projects/ops/brieflow-analysis/.snakemake/scripts/tmptl4kx3vm.nd2_to_tiff.py' returned non-zero exit status 1.
+RuleException:
+CalledProcessError in file /Users/cspeters/projects/ops/brieflow-analysis/brieflow/workflow/rules/preprocess.smk, line 25:
+Command 'set -euo pipefail;  /Users/cspeters/anaconda3/envs/brieflow_main_env/bin/python3.11 /Users/cspeters/projects/ops/brieflow-analysis/.snakemake/scripts/tmpiqeipdi7.extract_tile_metadata.py' returned non-zero exit status 1.
+Error in rule convert_sbs:
+    jobid: 37
+    output: analysis/brieflow_output/preprocess/images/sbs/P-1_W-6_T-1_C-1__image.tiff
+
+RuleException:
+CalledProcessError in file /Users/cspeters/projects/ops/brieflow-analysis/brieflow/workflow/rules/preprocess.smk, line 25:
+Command 'set -euo pipefail;  /Users/cspeters/anaconda3/envs/brieflow_main_env/bin/python3.11 /Users/cspeters/projects/ops/brieflow-analysis/.snakemake/scripts/tmp2ok1hpik.extract_tile_metadata.py' returned non-zero exit status 1.
+[Thu Aug 21 13:53:17 2025]
+[Thu Aug 21 13:53:17 2025]
+[Thu Aug 21 13:53:17 2025]
+[Thu Aug 21 13:53:17 2025]
+[Thu Aug 21 13:53:17 2025]
+[Thu Aug 21 13:53:17 2025]
+Error in rule extract_metadata_sbs:
+    jobid: 17
+    output: analysis/brieflow_output/preprocess/metadata/sbs/P-1_W-6_T-3_C-1__metadata.tsv
+
+[Thu Aug 21 13:53:17 2025]
+[Thu Aug 21 13:53:17 2025]
+[Thu Aug 21 13:53:17 2025]
+[Thu Aug 21 13:53:17 2025]
+Error in rule extract_metadata_sbs:
+    jobid: 4
+    output: analysis/brieflow_output/preprocess/metadata/sbs/P-1_W-6_T-0_C-3__metadata.tsv
+
+Finished job 90.
+Error in rule extract_metadata_sbs:
+    jobid: 31
+    output: analysis/brieflow_output/preprocess/metadata/sbs/P-1_W-6_T-5_C-5__metadata.tsv
+
+Error in rule extract_metadata_sbs:
+    jobid: 30
+    output: analysis/brieflow_output/preprocess/metadata/sbs/P-1_W-6_T-5_C-4__metadata.tsv
+
+Error in rule convert_sbs:
+    jobid: 41
+    output: analysis/brieflow_output/preprocess/images/sbs/P-1_W-6_T-1_C-5__image.tiff
+
+Error in rule extract_metadata_sbs:
+    jobid: 2
+    output: analysis/brieflow_output/preprocess/metadata/sbs/P-1_W-6_T-0_C-1__metadata.tsv
+
+Error in rule convert_sbs:
+    jobid: 36
+    output: analysis/brieflow_output/preprocess/images/sbs/P-1_W-6_T-0_C-5__image.tiff
+
+Error in rule convert_sbs:
+    jobid: 42
+    output: analysis/brieflow_output/preprocess/images/sbs/P-1_W-6_T-2_C-1__image.tiff
+
+Error in rule extract_metadata_sbs:
+    jobid: 3
+    output: analysis/brieflow_output/preprocess/metadata/sbs/P-1_W-6_T-0_C-2__metadata.tsv
+
+Error in rule extract_metadata_sbs:
+    jobid: 5
+    output: analysis/brieflow_output/preprocess/metadata/sbs/P-1_W-6_T-0_C-4__metadata.tsv
+
+7 of 171 steps (4%) done
+Select jobs to execute...
+Execute 5 jobs...
+
+[Thu Aug 21 13:53:18 2025]
+localrule extract_metadata_sbs:
+    output: analysis/brieflow_output/preprocess/metadata/sbs/P-1_W-6_T-3_C-4__metadata.tsv
+    jobid: 20
+    reason: Missing output files: analysis/brieflow_output/preprocess/metadata/sbs/P-1_W-6_T-3_C-4__metadata.tsv
+    wildcards: plate=1, well=6, tile=3, cycle=4
+    resources: tmpdir=/var/folders/4g/41cjjsn57vb448hbcj_0skkc0000h_/T
+
+[Thu Aug 21 13:53:18 2025]
+localrule extract_metadata_phenotype:
+    input: /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining2_20250226_140858_260/Well6_Point6_0032_ChannelDAPI_2_Seq0032.nd2, /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining2_20250226_140858_260/Well6_Point6_0032_ChannelCy3_Seq28762.nd2, /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining2_20250226_140858_260/Well6_Point6_0032_ChannelFar-red_Seq43127.nd2, /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining2_20250226_140858_260/Well6_Point6_0032_ChannelGFP_1_Seq14397.nd2
+    output: analysis/brieflow_output/preprocess/metadata/phenotype/P-1_W-Well6_T-32__metadata.tsv
+    jobid: 100
+    reason: Missing output files: analysis/brieflow_output/preprocess/metadata/phenotype/P-1_W-Well6_T-32__metadata.tsv
+    wildcards: plate=1, well=Well6, tile=32
+    resources: tmpdir=/var/folders/4g/41cjjsn57vb448hbcj_0skkc0000h_/T
+
+[Thu Aug 21 13:53:18 2025]
+localrule extract_metadata_sbs:
+    output: analysis/brieflow_output/preprocess/metadata/sbs/P-1_W-6_T-2_C-4__metadata.tsv
+    jobid: 15
+    reason: Missing output files: analysis/brieflow_output/preprocess/metadata/sbs/P-1_W-6_T-2_C-4__metadata.tsv
+    wildcards: plate=1, well=6, tile=2, cycle=4
+    resources: tmpdir=/var/folders/4g/41cjjsn57vb448hbcj_0skkc0000h_/T
+
+[Thu Aug 21 13:53:18 2025]
+localrule convert_phenotype:
+    input: /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining1_20250221_140528_194/Well6_Point6_0001_ChannelDAPI_2_Seq0001.nd2, /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining1_20250221_140528_194/Well6_Point6_0001_ChannelCy3_Seq28731.nd2, /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining1_20250221_140528_194/Well6_Point6_0001_ChannelFar-red_Seq43096.nd2, /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining1_20250221_140528_194/Well6_Point6_0001_ChannelGFP_1_Seq14366.nd2, /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining2_20250226_140858_260/Well6_Point6_0001_ChannelDAPI_2_Seq0001.nd2, /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining2_20250226_140858_260/Well6_Point6_0001_ChannelCy3_Seq28731.nd2, /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining2_20250226_140858_260/Well6_Point6_0001_ChannelFar-red_Seq43096.nd2, /Users/cspeters/projects/ops/data/ops_test_imgs/pheno_imgs_1/Staining2_20250226_140858_260/Well6_Point6_0001_ChannelGFP_1_Seq14366.nd2
+    output: analysis/brieflow_output/preprocess/images/phenotype/P-1_W-Well6_T-1__image.tiff
+    jobid: 120
+    reason: Missing output files: analysis/brieflow_output/preprocess/images/phenotype/P-1_W-Well6_T-1__image.tiff
+    wildcards: plate=1, well=Well6, tile=1
+    resources: tmpdir=/var/folders/4g/41cjjsn57vb448hbcj_0skkc0000h_/T
+
+[Thu Aug 21 13:53:18 2025]
+localrule extract_metadata_sbs:
+    output: analysis/brieflow_output/preprocess/metadata/sbs/P-1_W-6_T-1_C-1__metadata.tsv
+    jobid: 7
+    reason: Missing output files: analysis/brieflow_output/preprocess/metadata/sbs/P-1_W-6_T-1_C-1__metadata.tsv
+    wildcards: plate=1, well=6, tile=1, cycle=1
+    resources: tmpdir=/var/folders/4g/41cjjsn57vb448hbcj_0skkc0000h_/T
+
+RuleException:
+CalledProcessError in file /Users/cspeters/projects/ops/brieflow-analysis/brieflow/workflow/rules/preprocess.smk, line 25:
+Command 'set -euo pipefail;  /Users/cspeters/anaconda3/envs/brieflow_main_env/bin/python3.11 /Users/cspeters/projects/ops/brieflow-analysis/.snakemake/scripts/tmpha2c9h7t.extract_tile_metadata.py' returned non-zero exit status 1.
+[Thu Aug 21 13:53:18 2025]
+Error in rule extract_metadata_sbs:
+    jobid: 7
+    output: analysis/brieflow_output/preprocess/metadata/sbs/P-1_W-6_T-1_C-1__metadata.tsv
+
+RuleException:
+CalledProcessError in file /Users/cspeters/projects/ops/brieflow-analysis/brieflow/workflow/rules/preprocess.smk, line 25:
+Command 'set -euo pipefail;  /Users/cspeters/anaconda3/envs/brieflow_main_env/bin/python3.11 /Users/cspeters/projects/ops/brieflow-analysis/.snakemake/scripts/tmpj7mnajqa.extract_tile_metadata.py' returned non-zero exit status 1.
+RuleException:
+CalledProcessError in file /Users/cspeters/projects/ops/brieflow-analysis/brieflow/workflow/rules/preprocess.smk, line 25:
+Command 'set -euo pipefail;  /Users/cspeters/anaconda3/envs/brieflow_main_env/bin/python3.11 /Users/cspeters/projects/ops/brieflow-analysis/.snakemake/scripts/tmpp20i_h9u.extract_tile_metadata.py' returned non-zero exit status 1.
+[Thu Aug 21 13:53:18 2025]
+[Thu Aug 21 13:53:18 2025]
+Error in rule extract_metadata_sbs:
+    jobid: 20
+    output: analysis/brieflow_output/preprocess/metadata/sbs/P-1_W-6_T-3_C-4__metadata.tsv
+
+Error in rule extract_metadata_sbs:
+    jobid: 15
+    output: analysis/brieflow_output/preprocess/metadata/sbs/P-1_W-6_T-2_C-4__metadata.tsv
+
+RuleException:
+CalledProcessError in file /Users/cspeters/projects/ops/brieflow-analysis/brieflow/workflow/rules/preprocess.smk, line 25:
+Command 'set -euo pipefail;  /Users/cspeters/anaconda3/envs/brieflow_main_env/bin/python3.11 /Users/cspeters/projects/ops/brieflow-analysis/.snakemake/scripts/tmpffoxxw1c.extract_tile_metadata.py' returned non-zero exit status 1.
+[Thu Aug 21 13:53:18 2025]
+Error in rule extract_metadata_sbs:
+    jobid: 13
+    output: analysis/brieflow_output/preprocess/metadata/sbs/P-1_W-6_T-2_C-2__metadata.tsv
+
+[Thu Aug 21 13:53:18 2025]
+Finished job 79.
+8 of 171 steps (5%) done
+[Thu Aug 21 13:53:18 2025]
+Finished job 100.
+9 of 171 steps (5%) done
+[Thu Aug 21 13:53:27 2025]
+Finished job 144.
+10 of 171 steps (6%) done
+[Thu Aug 21 13:53:27 2025]
+Finished job 120.
+11 of 171 steps (6%) done
+[Thu Aug 21 13:53:27 2025]
+Finished job 143.
+12 of 171 steps (7%) done
+[Thu Aug 21 13:53:27 2025]
+Finished job 156.
+13 of 171 steps (8%) done
+[Thu Aug 21 13:53:27 2025]
+Finished job 145.
+14 of 171 steps (8%) done
+[Thu Aug 21 13:53:27 2025]
+Finished job 126.
+15 of 171 steps (9%) done
+Shutting down, this might take some time.
+Exiting because a job execution failed. Look above for error message
+Complete log: .snakemake/log/2025-08-21T135305.963750.snakemake.log
+WorkflowError:
+At least one job did not complete successfully.

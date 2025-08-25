@@ -1,5 +1,9 @@
 #!/bin/bash
 
+# activate conda env so snakemake is available
+source /gpfs/gsfs12/users/koppikarps/conda/etc/profile.d/conda.sh
+conda activate brieflow_main_env
+
 # Log all output to a log file (stdout and stderr)
 mkdir -p slurm/slurm_output/main
 start_time_formatted=$(date +%Y%m%d_%H%M%S)
@@ -10,7 +14,7 @@ exec > >(tee -a "$log_file") 2>&1
 start_time=$(date +%s)
 
 # TODO: Set number of plates to process
-NUM_PLATES=None
+NUM_PLATES=1
 
 echo "===== STARTING SEQUENTIAL PROCESSING OF $NUM_PLATES PLATES ====="
 
