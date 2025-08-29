@@ -6,3 +6,4 @@ analysis/brieflow_output/
 .DS_Store
 analysis/novaseq_250604/slurm/slurm_output/rule/*.out
 analysis/novaseq_250604/
+analysis/config/*.tsv
