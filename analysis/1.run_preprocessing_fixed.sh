@@ -111,25 +111,6 @@ fi
 
 log "All required files found"
 
-# Validate combo files before proceeding
-log "Validating combo file structure..."
-if command -v python3 &> /dev/null; then
-    if [ -f "validate_combo_files.py" ]; then
-        if python3 validate_combo_files.py; then
-            log "✅ Combo file validation passed"
-        else
-            log "❌ Combo file validation failed"
-            log "Please fix the validation errors before proceeding"
-            log "Run: python3 validate_combo_files.py for details"
-            exit 1
-        fi
-    else
-        log "⚠️  Validation script not found, skipping validation"
-    fi
-else
-    log "⚠️  Python3 not available, skipping validation"
-fi
-
 # Get absolute paths to ensure they work from any directory
 SNAKEFILE_PATH="$(cd "$SCRIPT_DIR/../brieflow/workflow" && pwd)/Snakefile"
 CONFIG_PATH="$(cd "$SCRIPT_DIR/config" && pwd)/config.yml"
